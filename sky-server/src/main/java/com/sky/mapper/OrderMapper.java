@@ -67,4 +67,10 @@ public interface OrderMapper {
     Double sumTurnover(Map map);
 
 
+    /**
+     * 根据日期范围查询订单数量
+     * @param map
+     * @return
+     */
+    Integer countByDateRange(Map map);
 }
