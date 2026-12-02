@@ -46,4 +46,10 @@ public interface ShoppingCartMapper {
      * @param shoppingCart
      */
     void deleteByCondition(ShoppingCart shoppingCart);
+
+    /**
+     * 批量插入购物车
+     * @param shoppingCarts
+     */
+    void insertBatch(List<ShoppingCart> shoppingCarts);
 }
