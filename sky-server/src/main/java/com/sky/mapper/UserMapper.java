@@ -4,6 +4,9 @@ import com.sky.entity.User;
 import org.apache.ibatis.annotations.Mapper;
 import org.apache.ibatis.annotations.Select;
 
+import java.time.LocalDateTime;
+import java.util.Map;
+
 @Mapper
 public interface UserMapper {
 
@@ -17,4 +20,9 @@ public interface UserMapper {
      * 插入用户
      */
     void insert(User user);
+
+    /**
+     * 根据日期范围查询用户数量
+     */
+    Integer countByDateRange(Map map);
 }
