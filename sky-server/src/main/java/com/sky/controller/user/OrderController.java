@@ -74,4 +74,15 @@ public class OrderController {
         orderService.repetitionOrder(id);
         return Result.success();
     }
+
+    /**
+     * 用户催单
+     */
+    @GetMapping("/reminder/{id}")
+    @ApiOperation("用户催单")
+    public Result reminder(@PathVariable Long id){
+        log.info("用户催单：{}", id);
+        orderService.reminder(id);
+        return Result.success();
+    }
 }
