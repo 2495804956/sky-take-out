@@ -87,7 +87,7 @@
     <select id="getTop10" resultType="com.sky.dto.GoodsSalesDTO">
         select od.name, sum(od.number) as number
         from order_detail od, orders o
-        where od.id = o.id and o.status = 5
+        where od.order_id = o.id and o.status = 5
 
             <if test="beginTime != null">
                 and o.order_time &gt;= #{beginTime}
