@@ -55,4 +55,14 @@ public class ReportController {
         log.info("订单统计");
         return Result.success(reportService.orderStatistics(begin, end));
     }
+
+    /**
+     * 查询销量排名top10
+     */
+    @GetMapping("/top10")
+    @ApiOperation("查询销量排名top10")
+    public Result<SalesTop10ReportVO> top10(@DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate begin, @DateTimeFormat(pattern = "yyyy-MM-dd") LocalDate end) {
+        log.info("查询销量排名top10");
+        return Result.success(reportService.top10(begin, end));
+    }
 }
